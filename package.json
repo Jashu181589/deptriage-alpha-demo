@@ -1,0 +1,21 @@
+{
+  "name": "deptriage-alpha-demo",
+  "version": "1.0.0",
+  "description": "Minimal Node.js demonstration project for DepTriage testing",
+  "private": true,
+  "main": "src/app.js",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node tests/app.test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "legacy-parser": "2.4.0"
+  }
+}
